@@ -148,7 +148,6 @@
             this.Controls.Add(this.lblTitulo_Problema01);
             this.Name = "Problema_1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Form1";
             this.ResumeLayout(false);
             this.PerformLayout();
 

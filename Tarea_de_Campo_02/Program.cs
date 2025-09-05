@@ -16,7 +16,7 @@ namespace Tarea_de_Campo_02
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Problema_1());
+            Application.Run(new PrincipalFrm());
         }
     }
 }
